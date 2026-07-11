@@ -131,3 +131,66 @@ document.querySelectorAll(".nav-links a").forEach(link => {
     });
 
 });
+/* ===========================
+      GMS ASSISTANT
+=========================== */
+
+const assistantBtn = document.getElementById("assistantBtn");
+const assistantBox = document.getElementById("assistantBox");
+const assistantClose = document.getElementById("assistantClose");
+
+assistantBtn.addEventListener("click", () => {
+    assistantBox.style.display = "block";
+});
+
+assistantClose.addEventListener("click", () => {
+    assistantBox.style.display = "none";
+});
+
+/* Browse Mobiles */
+document.querySelector('[data-target="featured"]')
+.addEventListener("click", () => {
+
+    document.getElementById("featured")
+    .scrollIntoView({
+        behavior: "smooth"
+    });
+
+    assistantBox.style.display = "none";
+});
+
+/* Latest Offers */
+document.querySelector('[data-target="deals"]')
+.addEventListener("click", () => {
+
+    document.getElementById("deals")
+    .scrollIntoView({
+        behavior: "smooth"
+    });
+
+    assistantBox.style.display = "none";
+});
+
+/* Contact */
+document.querySelector('[data-target="contact"]')
+.addEventListener("click", () => {
+
+    document.getElementById("contact")
+    .scrollIntoView({
+        behavior: "smooth"
+    });
+
+    assistantBox.style.display = "none";
+});
+
+/* Google Maps */
+document.getElementById("assistantDirections")
+.addEventListener("click", () => {
+
+    window.open(
+        "https://maps.app.goo.gl/VwJmnVH8M4RSm7kC6",
+        "_blank"
+    );
+
+    assistantBox.style.display = "none";
+});

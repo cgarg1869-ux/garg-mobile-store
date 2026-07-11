@@ -2022,6 +2022,20 @@ ul {
         display: block;
 
     }
+    #assistantBtn{
+
+    right:18px;
+    bottom:230px;
+
+    }
+
+    #assistantBox{
+
+    width:90%;
+    right:5%;
+    bottom:310px;
+
+    }
 }
 
 /* <-- Final closing brace */
@@ -2094,5 +2108,99 @@ ul {
 
     transform:
  scale(1.08);
+
+}
+/* ===========================
+      GMS ASSISTANT
+=========================== */
+
+#assistantBtn{
+    position:fixed;
+    bottom:250px;
+    right:25px;
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    background:#ff4d4d;
+    color:#fff;
+    font-size:24px;
+    cursor:pointer;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+    z-index:9999;
+    transition:.35s;
+}
+
+#assistantBtn:hover{
+    transform:scale(1.1);
+}
+
+#assistantBox{
+    position:fixed;
+    bottom:325px;
+    right:25px;
+    width:320px;
+    background:#fff;
+    border-radius:20px;
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+    padding:20px;
+    display:none;
+    z-index:9999;
+    animation:assistantFade .35s ease;
+}
+
+.assistant-header{
+    font-size:22px;
+    font-weight:700;
+    color:#14213d;
+    margin-bottom:15px;
+}
+
+#assistantBox p{
+    color:#555;
+    margin-bottom:20px;
+}
+
+.assistant-option{
+    width:100%;
+    border:none;
+    background:#f5f7fb;
+    margin-bottom:12px;
+    padding:14px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+    text-align:left;
+}
+
+.assistant-option:hover{
+    background:#2563eb;
+    color:white;
+}
+
+#assistantClose{
+    width:100%;
+    margin-top:10px;
+    border:none;
+    background:#ef4444;
+    color:#fff;
+    padding:13px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+@keyframes assistantFade{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
 
 }
